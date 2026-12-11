@@ -54,3 +54,4 @@ Automated and verified development entries.
 - `2026-12-10 11:24:31 +0530`: feat(ui): refine glassmorphism panel blur and border radius
 - `2026-12-10 12:02:31 +0530`: chore(tokens): audit core css tokens and variable mappings
 - `2026-12-10 12:12:31 +0530`: feat(ui): refine glassmorphism panel blur and border radius
+- `2026-12-12 01:13:45 +0530`: test(unit): add shallow rendering tests for modal backdrop
